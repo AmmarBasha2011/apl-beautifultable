@@ -1,0 +1,20 @@
+{
+  "name": "beautifultable",
+  "package": "beautifultable",
+  "version": "1.0.0",
+  "title": "مكتبة beautifultable — مكتبة beautifultable للغة APL للغة APL",
+  "description": "مكتبة beautifultable للغة APL. كلمات عربية للغة APL تلف حزمة beautifultable.",
+  "entry": "beautifultable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "beautifultable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "beautifultable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-beautifultable"
+}
