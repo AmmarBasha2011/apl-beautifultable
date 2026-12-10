@@ -3,7 +3,7 @@
  "package": "beautifultable",
  "version": "1.0.0",
  "title": "مكتبة beautifultable للغة APL",
- "description": "مكتبة beautifultable للغة APL. كلمات عربية للغة APL تلف حزمة beautifultable.",
+ "description": "طباعة جداول نصية في الطرفية بأسماء عربية: الصفوف والقوائم وعدّ عناصرها.",
  "entry": "beautifultable_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
